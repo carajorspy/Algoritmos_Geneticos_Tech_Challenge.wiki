@@ -382,28 +382,7 @@ def executar_evolucao(self, geracoes=50):
         
     return melhores_pontuacoes, self.melhor_individuo
 ```
-4. Código Principal
-pythonCopyif __name__ == "__main__":
-    # Executa o processo de otimização e visualiza os resultados
 
-Cria um otimizador genético com população de 100 indivíduos e taxa de mutação de 10%.
-Executa a evolução por 20 gerações.
-Visualiza o processo de evolução e o mecanismo otimizado.
-Compara o resultado com o design original de Jansen.
-
-O processo começa com uma população aleatória gerada por `inicializar_populacao()`, depois executa `evoluir_geracao()` repetidamente, rastreando as melhores pontuações ao longo do tempo.
-
-### Resumo do algoritmo genético
-
-Em resumo, o algoritmo genético usado para otimizar o mecanismo Strandbeest funciona assim:
-
-1. **Inicialização**: Cria uma população inicial de possíveis designs de mecanismos com comprimentos de links aleatórios
-2. **Avaliação**: Testa cada design na simulação e atribui uma pontuação baseada na qualidade do movimento do pé
-3. **Seleção**: Seleciona indivíduos para reprodução, favorecendo os que têm melhor desempenho
-4. **Cruzamento**: Combina as características de dois pais para criar novos designs
-5. **Mutação**: Introduz pequenas variações aleatórias para explorar novas possibilidades
-6. **Elitismo**: Garante que o melhor indivíduo de cada geração sobreviva para a próxima
-7. **Repetição**: Repete o processo por várias gerações, melhorando gradualmente os designs
 
 Este processo imita a evolução natural para encontrar proporções de links que criam um movimento de pé mais eficiente para o mecanismo Strandbeest.
 
